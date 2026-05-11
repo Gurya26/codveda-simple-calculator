@@ -1,18 +1,31 @@
-# Simple Calculator
+# 🧮 Simple Calculator Website
 
-This is a basic Python calculator project developed for the Codveda Python Internship.
+A modern and responsive calculator website developed using HTML, CSS, and JavaScript for the Codveda Python Internship Program.
 
-## Features
-- Addition
-- Subtraction
-- Multiplication
-- Division
+## 🚀 Features
+
+- Addition, subtraction, multiplication, and division
+- Keyboard support
+- Responsive design
+- Modern dark UI
 - Error handling
+- Interactive buttons and hover effects
 
-## Technologies Used
-- Python
+## 🛠️ Technologies Used
 
-## How to Run
+- HTML5
+- CSS3
+- JavaScript
 
-```bash
-python calculator.py
+## 🌐 Live Demo
+
+👉 https://codveda-simple-calculator.netlify.app/
+
+## 📂 Project Structure
+
+Level_1_Simple_Calculator
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
